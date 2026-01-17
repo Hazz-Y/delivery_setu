@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeliverySetu | Geo-Risk Intelligence</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="background-mesh"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <a href="landing.html">
+                    <img src="images/delivery_setu_logo.png" alt="DeliverySetu" class="dashboard-logo">
+                </a>
+            </div>
+            <div class="status-badge" id="systemStatus">System Online</div>
+        </header>
+
+        <!-- Main Dashboard Grid -->
+        <main class="dashboard-grid">
+
+            <!-- Sidebar / Control Panel -->
+            <aside class="glass-card control-panel">
+                <h2>🔎 Zone Selector</h2>
+                <div class="form-group">
+                    <label>State</label>
+                    <select id="stateSelect">
+                        <option value="">Select State...</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>District</label>
+                    <select id="districtSelect" disabled>
+                        <option value="">Select District...</option>
+                    </select>
+                </div>
+                <button id="analyzeBtn" class="neon-btn">Analyze Risk</button>
+
+                <div class="global-stats">
+                    <h3>Global Stats</h3>
+                    <div class="stat-item">
+                        <span>Total Zones</span>
+                        <span id="statTotal" class="glow-text">--</span>
+                    </div>
+                    <div class="stat-item">
+                        <span>High Risk</span>
+                        <span id="statHigh" class="glow-text red">--</span>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <section class="content-area">
+
+                <!-- Risk Score Card (Hero) -->
+                <div class="glass-card risk-hero">
+                    <div class="risk-meter-container">
+                        <canvas id="riskGauge"></canvas>
+                        <div class="risk-value">
+                            <span id="riskScoreDisplay">--</span>
+                            <small>Risk Score</small>
+                        </div>
+                    </div>
+                    <div class="risk-details">
+                        <h2 id="zoneTitle">Select a Zone</h2>
+                        <div class="badge-container">
+                            <span id="riskLevelBadge" class="badge">--</span>
+                            <span id="clusterBadge" class="badge">--</span>
+                        </div>
+                        <p id="recommendationText" class="recommendation">
+                            Select a district to view delivery recommendations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Metrics Grid -->
+                <div class="metrics-grid">
+                    <div class="glass-card metric-card">
+                        <h4>Address Volatility</h4>
+                        <div class="metric-value" id="valAddress">--</div>
+                        <p class="metric-desc">Freq. of address updates</p>
+                        <div class="progress-bar">
+                            <div class="fill" id="barAddress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="glass-card metric-card">
+                        <h4>Mobile Churn</h4>
+                        <div class="metric-value" id="valMobile">--</div>
+                        <p class="metric-desc">Sim card turnover rate</p>
+                        <div class="progress-bar">
+                            <div class="fill" id="barMobile" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="glass-card metric-card">
+                        <h4>Biometric Stability</h4>
+                        <div class="metric-value" id="valBio">--</div>
+                        <p class="metric-desc">Identity verification consistency</p>
+                        <div class="progress-bar">
+                            <div class="fill" id="barBio" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="glass-card metric-card">
+                        <h4>Market Growth</h4>
+                        <div class="metric-value" id="valGrowth">--</div>
+                        <p class="metric-desc">Annual Aadhaar enrolments</p>
+                        <div class="progress-bar">
+                            <div class="fill" id="barGrowth" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="charts-row">
+                    <div class="glass-card chart-card">
+                        <h3>Top Risky Districts <small
+                                style="font-size:0.8rem; color:var(--text-muted); font-weight:400">(Based on aggregate
+                                volatility)</small></h3>
+                        <canvas id="topRiskChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Additional Analytics Row -->
+                <div class="analytics-row">
+                    <div class="glass-card chart-card">
+                        <h3>Risk Level Distribution <small
+                                style="font-size:0.8rem; color:var(--text-muted); font-weight:400">(All zones)</small>
+                        </h3>
+                        <canvas id="riskDistChart"></canvas>
+                    </div>
+                    <div class="glass-card chart-card">
+                        <h3>Risk by Cluster <small
+                                style="font-size:0.8rem; color:var(--text-muted); font-weight:400">(K-Means
+                                grouping)</small></h3>
+                        <canvas id="clusterChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <footer class="dash-footer"
+                    style="text-align: center; padding: 20px; color: var(--text-muted); font-size: 0.8rem; margin-top: 20px;">
+                    <p>Powered by Public Data & AI • © DeliverySetu, 2026 - All Right Reserved</p>
+                </footer>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js?v=4"></script>
+</body>
+
+</html>

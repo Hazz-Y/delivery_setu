@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeliverySetu - Public Delivery Risk Intelligence Platform</title>
+    <link rel="stylesheet" href="landing.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="gov-header">
+        <div class="container header-content">
+            <div class="logo-section">
+                <!-- DeliverySetu Logo -->
+                <a href="landing.html">
+                    <img src="images/delivery_setu_logo.png" alt="DeliverySetu" class="brand-logo">
+                </a>
+            </div>
+            <nav class="gov-nav">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#solution">Solution</a></li>
+                    <li><a href="#technology">Technology</a></li>
+                    <li><a href="#data">Data Source</a></li>
+                    <li><a href="dashboard.html" class="btn-nav">Try Product</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">Official Public Beta</span>
+                <h1>Public Delivery Risk Intelligence Platform</h1>
+                <p class="subtitle">AI-powered delivery risk prediction leveraging aggregated UIDAI Aadhaar enrolment
+                    and demographic trends to mitigate logistics inefficiencies.</p>
+                <div class="hero-buttons">
+                    <a href="dashboard.html" class="btn btn-primary">Try Live Dashboard</a>
+                    <a href="#technology" class="btn btn-secondary">View Architecture</a>
+                </div>
+            </div>
+            <div class="hero-graphic">
+            </div>
+        </div>
+    </section>
+
+    <!-- Logo Strip -->
+    <section class="logo-strip">
+        <div class="container">
+            <p class="strip-label">Powered by Public Data</p>
+            <div class="logos">
+                <img src="images/aadhaar.png" alt="UIDAI" class="gov-logo">
+                <img src="images/digital_india.png" alt="Digital India" class="gov-logo">
+                <img src="images/Ministry_of_Electronics.png" alt="MeitY" class="gov-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="section solution-section">
+        <div class="container">
+            <h2 class="section-title">The Challenge & Solution</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Problem</h3>
+                    <p>E-commerce logistics face high RTO (Return to Origin) rates due to address instability, fake
+                        orders, and rapidly migrating populations in emerging zones.</p>
+                </div>
+                <div class="card">
+                    <h3>Intelligence</h3>
+                    <p>We analyze demographic stability using Aadhaar update trends (Address, Mobile, Biometric changes)
+                        to proxy delivery reliability.</p>
+                </div>
+                <div class="card">
+                    <h3>Output</h3>
+                    <p>Granular Zone-wise Risk Scoring (Low/Medium/High) allowing logistics partners to dynamically
+                        switch between COD and Prepaid modes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="technology" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">System Architecture</h2>
+            <div class="architecture-diagram" id="archDiagram">
+                <div class="arch-step">
+                    <div class="arch-box">CSV Data Sources</div>
+                    <div class="arch-label">UIDAI Aggregated Data</div>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-step">
+                    <div class="arch-box">ETL Pipeline</div>
+                    <div class="arch-label">Cleaning & Normalization</div>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-step">
+                    <div class="arch-box">Risk Engine</div>
+                    <div class="arch-label">Rule-Based + K-Means</div>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-step">
+                    <div class="arch-box">FastAPI</div>
+                    <div class="arch-label">High-Performance Backend</div>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-step">
+                    <div class="arch-box focus">Web Dashboard</div>
+                    <div class="arch-label">Interactive UI</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Source Section -->
+    <section id="data" class="section">
+        <div class="container">
+            <h2 class="section-title">Data Compliance & Integrity</h2>
+            <div class="compliance-box">
+                <p>This system uses <strong>aggregated and anonymized</strong> datasets published by UIDAI (Government
+                    of India). The system strictly adheres to privacy standards:</p>
+                <ul>
+                    <li>No usage of Personal Identifiable Information (PII).</li>
+                    <li>No access to Aadhaar Numbers.</li>
+                    <li>Analysis restricted to State and District level trends.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Explore Zone Intelligence?</h2>
+            <p>Access the live risk dashboard to view real-time insights.</p>
+            <a href="dashboard.html" class="btn btn-primary btn-large">Launch Live Risk Dashboard</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gov-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <img src="images/delivery_setu_logo.png" alt="DeliverySetu" class="footer-logo">
+                    <p>Public Data Intelligence Platform</p>
+                </div>
+                <div class="footer-right">
+                    <p>Data Source: UIDAI (Government of India)</p>
+                    <p class="disclaimer">For research and hackathon demonstration only.</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; DeliverySetu, 2026 - All Right Reserved
+            </div>
+        </div>
+    </footer>
+
+    <script src="landing.js"></script>
+</body>
+
+</html>
