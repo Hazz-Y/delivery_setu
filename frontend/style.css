@@ -368,3 +368,16 @@ select:focus {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+.dash-footer {
+    background: rgba(30, 58, 138, 0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    margin-top: 40px;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.8rem;
+}

@@ -15,7 +15,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-DATA_PATH = r"../output/zone_risk_output.csv"
+# Robust data path resolution
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_PATH = os.path.join(BASE_DIR, "..", "output", "zone_risk_output.csv")
 
 # Global dataframe
 df = pd.DataFrame()
