@@ -1,4 +1,7 @@
-const API_BASE = 'http://localhost:8000/api';
+// Automatically switch between Localhost (Port 8000) and Vercel (Relative Path)
+const API_BASE = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+    ? 'http://localhost:8000/api'
+    : '/api';
 
 // DOM Elements
 const stateSelect = document.getElementById('stateSelect');
