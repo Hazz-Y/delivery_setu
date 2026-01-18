@@ -1,4 +1,7 @@
 # DeliverySetu – Geo-Risk Intelligence System for E-commerce using Aadhaar Trends
+[![Vercel Deploy](https://therealsujitk-vercel-badge.vercel.app/?app=delivery-setu)](https://delivery-setu.vercel.app)
+
+**👉 Live Demo:** [https://delivery-setu.vercel.app](https://delivery-setu.vercel.app)
 
 ## 1. Project Overview
 **DeliverySetu** ("Bridge for Delivery") is an advanced data intelligence platform designed to maximize e-commerce delivery success rates 
